@@ -896,7 +896,7 @@ public final class HideStatusBarPatch {
      * the display cutout twice.
      */
     public static void setShortsPlayerPadding(View view, int left, int top, int right, int bottom) {
-        view.setPadding(left, HIDE_STATUS_BAR ? 0 : top, right, bottom);
+        view.setPadding(left, HIDE_STATUS_BAR || DimShortsOverlayPatch.isImmersive() ? 0 : top, right, bottom);
     }
 
     /**
