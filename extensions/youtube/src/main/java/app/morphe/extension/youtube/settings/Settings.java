@@ -1095,6 +1095,9 @@ public class Settings extends SharedYouTubeSettings {
     public static final BooleanSetting SHORTS_AUTOPLAY = new BooleanSetting("morphe_shorts_autoplay", FALSE);
     public static final BooleanSetting SHORTS_AUTOPLAY_BACKGROUND = new BooleanSetting("morphe_shorts_autoplay_background", TRUE);
     public static final BooleanSetting SHORTS_AUTOPLAY_FLYOUT_BUTTON = new BooleanSetting("morphe_shorts_autoplay_flyout_button", TRUE);
+    public static final BooleanSetting SKIP_LOW_ENGAGEMENT_SHORTS = new BooleanSetting("morphe_skip_low_engagement_shorts", TRUE);
+    public static final IntegerSetting SHORTS_MIN_LIKES = new IntegerSetting("morphe_shorts_min_likes", 0, parent(SKIP_LOW_ENGAGEMENT_SHORTS));
+    public static final IntegerSetting SHORTS_MIN_COMMENTS = new IntegerSetting("morphe_shorts_min_comments", 20, parent(SKIP_LOW_ENGAGEMENT_SHORTS));
 
     // Shorts player (Shorts)
     public static final BooleanSetting DISABLE_SHORTS_DOUBLE_TAP_TO_LIKE = new BooleanSetting("morphe_disable_shorts_double_tap_to_like", FALSE);

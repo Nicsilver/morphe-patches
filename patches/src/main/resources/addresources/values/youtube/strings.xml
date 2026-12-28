@@ -2243,6 +2243,15 @@ To show the \'Audio Track\' menu, change \'Spoof video streams\' to any client e
     <string name="morphe_shorts_autoplay_flyout_title_off">Autoplay Shorts · Off</string>
     <string name="morphe_shorts_autoplay_flyout_title_on">Autoplay Shorts · On</string>
 
+    <!-- layout.shortsengagement.skipLowEngagementShortsPatch -->
+    <string name="morphe_skip_low_engagement_shorts_category_title">Low engagement Shorts</string>
+    <string name="morphe_skip_low_engagement_shorts_title">Skip low engagement Shorts</string>
+    <string name="morphe_skip_low_engagement_shorts_summary">Swipes past Shorts with fewer likes or comments than the minimums below. A skipped Short can still be watched by swiping back to it</string>
+    <string name="morphe_shorts_min_likes_title">Minimum likes</string>
+    <string name="morphe_shorts_min_likes_summary">Skips Shorts with fewer likes than this. 0 ignores the likes</string>
+    <string name="morphe_shorts_min_comments_title">Minimum comments</string>
+    <string name="morphe_shorts_min_comments_summary">Skips Shorts with fewer comments than this. 0 ignores the comments</string>
+
     <!-- layout.shortsicons.shortsIconStylePatch -->
     <string name="morphe_shorts_icon_style_title">Shorts icon style</string>
     <string name="morphe_shorts_like_photo_title">Shorts liked heart</string>
