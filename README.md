@@ -35,7 +35,7 @@ All modifications made by Morphe, along with their dates, can be found in the Gi
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v2.8.0](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;332 patches total
+> **[v2.9.0](https://github.com/Nicsilver/morphe-patches/releases/tag/v2.9.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;334 patches total
 <details>
 <summary>📦 YouTube Music&nbsp;&nbsp;•&nbsp;&nbsp;77 patches</summary>
 <br>
@@ -128,7 +128,7 @@ All modifications made by Morphe, along with their dates, can be found in the Gi
 </details>
 
 <details>
-<summary>📦 YouTube&nbsp;&nbsp;•&nbsp;&nbsp;147 patches</summary>
+<summary>📦 YouTube&nbsp;&nbsp;•&nbsp;&nbsp;149 patches</summary>
 <br>
 
 **🎯 Supported versions:**
@@ -164,6 +164,7 @@ All modifications made by Morphe, along with their dates, can be found in the Gi
 | [Custom player overlay opacity](#custom-player-overlay-opacity) | Adds an option to change the opacity of the video player background when player controls are visible. |  |
 | [Daily video limit](#daily-video-limit) | Adds an option to hide the Home and Subscriptions feeds once a number of videos is watched in a day. |  |
 | [DeArrow](#dearrow) | Adds options to replace video thumbnails and titles using the DeArrow API, or replace video thumbnails with image captures from the video. |  |
+| [Dim Shorts overlay](#dim-shorts-overlay) | Adds options to reduce the brightness of the Shorts overlay and to hide the status bar in the Shorts player, to prevent OLED burn-in. |  |
 | [Disable DRC audio](#disable-drc-audio) | Adds options to disable DRC (Dynamic Range Compression) audio and loudness normalization. |  |
 | [Disable QUIC protocol](#disable-quic-protocol) | Adds an option to disable QUIC (Quick UDP Internet Connections) network protocol. |  |
 | [Disable Shorts resuming on startup](#disable-shorts-resuming-on-startup) | Adds an option to disable Shorts from resuming on app startup when Shorts were last being watched. |  |
@@ -267,6 +268,7 @@ All modifications made by Morphe, along with their dates, can be found in the Gi
 | [Shorts autoplay](#shorts-autoplay) | Adds options to automatically play the next Short, and a Shorts player menu item to turn it on or off. |  |
 | [Shorts icon style](#shorts-icon-style) | Adds options to change the style of the Shorts action button icons and to fill the liked heart with a picked photo. | • Custom icons |
 | [Shorts seekbar position](#shorts-seekbar-position) | Adds options to move the seekbar of the Shorts player up and change its side margins. |  |
+| [Skip low engagement Shorts](#skip-low-engagement-shorts) | Adds options to automatically skip Shorts with few likes or comments. |  |
 | [Skip silence](#skip-silence) | Adds an option to automatically skip silent pauses in audio playback. |  |
 | [Sleep timer button](#sleep-timer-button) | Adds an option to display a button in the video player that opens the sleep timer. |  |
 | [Snackbar](#snackbar) | Adds options to hide the snackbar or change its colors and shape. |  |

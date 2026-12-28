@@ -1,3 +1,16 @@
+## [2.9.0](https://github.com/Nicsilver/morphe-patches/compare/v2.8.0...v2.9.0) (2026-12-28)
+
+### ✨ New Features
+
+* **YouTube:** Add `Dim Shorts overlay` patch ([c8b14d6](https://github.com/Nicsilver/morphe-patches/commit/c8b14d67c3edac222e23dc043c04bd604709b2dd))
+* **YouTube:** Add `Skip low engagement Shorts` patch ([3514d10](https://github.com/Nicsilver/morphe-patches/commit/3514d106e6cf08fc995d6632cb3f2b2a67ebb2e1))
+
+### 🐛 Bug Fixes
+
+* **YouTube - Force RenderNext:** App crashes when a list is touched while one of its touch listeners is removed ([2a43ba5](https://github.com/Nicsilver/morphe-patches/commit/2a43ba50d6f157569769d86ece8241e7103efa2c))
+* **YouTube - Liquid glass:** App crashes in fullscreen if only some of the quick actions can be drawn as liquid glass ([#7168](https://github.com/Nicsilver/morphe-patches/issues/7168)) ([86e2171](https://github.com/Nicsilver/morphe-patches/commit/86e21717be64bd440054389c9ee58a6936125a5d))
+* **YouTube:** Video volume stays lowered or muted after a seek or in the next videos when it was changed during a voice over translation or a mute ([#6476](https://github.com/Nicsilver/morphe-patches/issues/6476)) ([0c98ceb](https://github.com/Nicsilver/morphe-patches/commit/0c98ceb40bd5698ab6f48ab64d956d7fec770f17))
+
 ## [2.8.0](https://github.com/MorpheApp/morphe-patches/compare/v2.7.0...v2.8.0) (2026-12-25)
 
 ### ✨ New Features
